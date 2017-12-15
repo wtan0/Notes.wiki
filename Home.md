@@ -19,3 +19,8 @@ Notes
 * If asking for all the combinations: dfs http://lintcode.com/en/problem/k-sum-ii/
 *
 * When DFSing, make sure to dedup for each iteration, applies to all subset related problems. 3sum, 4sum
+
+## 排列组合模版
+* 适用所有搜素问题
+* 什么条件输出
+* 什么情况跳过
