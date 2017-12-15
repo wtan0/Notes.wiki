@@ -17,3 +17,5 @@ Notes
 *
 * 3D DP: k sum. f[i][j][k]: from first i elements, pick j of them, sum up to k or not. http://lintcode.com/en/problem/k-sum/
 * If asking for all the combinations: dfs http://lintcode.com/en/problem/k-sum-ii/
+*
+* When DFSing, make sure to dedup for each iteration, applies to all subset related problems. 3sum, 4sum
