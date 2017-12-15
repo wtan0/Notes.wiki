@@ -12,8 +12,8 @@ Notes
 ## Review question & Solution
 * http://lintcode.com/en/problem/best-time-to-buy-and-sell-stock-iv/
 * https://www.jiuzhang.com/solution/best-time-to-buy-and-sell-stock-iv/
-
+*
 * Condition for exiting recursion: http://lintcode.com/en/problem/word-search-ii/
-
+*
 * 3D DP: k sum. f[i][j][k]: from first i elements, pick j of them, sum up to k or not. http://lintcode.com/en/problem/k-sum/
 * If asking for all the combinations: dfs http://lintcode.com/en/problem/k-sum-ii/
